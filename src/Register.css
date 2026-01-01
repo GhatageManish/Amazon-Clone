@@ -1,0 +1,29 @@
+.register {
+  width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  background-color: #f3f3f3;
+}
+
+.register h1 {
+  text-align: center;
+}
+
+.register input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+  border: 1px solid gray;
+  border-radius: 3px;
+}
+
+.register_button {
+  width: 100%;
+  padding: 10px;
+  background-color: orange;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}

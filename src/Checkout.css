@@ -1,0 +1,71 @@
+.checkout {
+  display: flex;               /* side by side layout */
+  justify-content: space-between; /* push left and right apart */
+  align-items: flex-start;     /* align items at the top */
+  padding: 20px;
+}
+
+.checked_left {
+  flex: 0.7; /* take ~70% width */
+}
+
+.checked_right {
+  flex: 0.3; /* take ~30% width */
+  padding: 20px;
+  background-color: #f3f3f3;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  height: fit-content; /* box only as tall as its content */
+}
+
+.checked_ad {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Basket product container */
+.checkout_product {
+  display: flex;
+  margin-bottom: 20px;
+  border-bottom: 1px solid lightgray;
+  padding-bottom: 10px;
+}
+
+/* Product image in basket */
+.checkout_product img {
+  width: 180px !important;
+  height: 180px !important;
+  object-fit: contain;
+  margin-right: 20px;
+  display: block;
+}
+
+
+/* Product info in basket */
+.checkout_product_info {
+  flex: 1;
+}
+
+.checkout_product_info p {
+  margin: 5px 0;
+}
+
+.checkout_product_price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+/* Remove button */
+.checkout_product_info button {
+  background-color: #f0c14b;
+  border: 1px solid #a88734;
+  color: #111;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+.checkout_product_info button:hover {
+  background-color: #ddb347;
+}

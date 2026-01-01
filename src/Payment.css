@@ -1,0 +1,81 @@
+.payment {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.payment h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.payment_container {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Review items section */
+.payment_item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid lightgray;
+}
+
+.payment_item img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-right: 20px;
+  border-radius: 5px;
+}
+
+.payment_item p {
+  margin: 5px 0;
+}
+
+/* Total */
+.payment_container h3 {
+  margin: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Payment form */
+.payment_form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment_form h4 {
+  margin-bottom: 10px;
+}
+
+.payment_form input {
+  padding: 10px;
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.payment_form button {
+  background-color: #f0c14b;
+  border: 1px solid #a88734;
+  color: #111;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.payment_form button:hover {
+  background-color: #ddb347;
+}

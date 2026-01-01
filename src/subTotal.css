@@ -1,0 +1,50 @@
+.subTotal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 300px;              /* fixed width for sidebar look */
+  height: auto;
+  padding: 20px;
+  background-color: #f3f3f3; /* light gray like Amazon */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.subTotal p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.subTotal strong {
+  font-weight: 600;
+}
+
+.subTotal_gift {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.subTotal_gift input {
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+/* Checkout button */
+.subTotal button {
+  background-color: #ff9900;   /* Amazon orange */
+  border: none;
+  border-radius: 6px;
+  height: 35px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.subTotal button:hover {
+  background-color: #f08804;   /* darker on hover */
+}

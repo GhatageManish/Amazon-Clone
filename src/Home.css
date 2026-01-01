@@ -1,0 +1,34 @@
+/* Wrapper */
+.home {
+  display: flex;
+  flex-direction: column; /* stack banner and rows vertically */
+  align-items: center;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Banner container */
+.home_container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px; /* space between banner and first product row */
+}
+
+/* Banner image */
+.home_image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px; /* optional rounded corners */
+}
+
+/* Product row */
+.home_row {
+  display: flex;
+  flex-wrap: wrap; /* wrap to next line if too many products */
+  gap: 20px;       /* space between products */
+  margin-bottom: 20px; /* space between rows */
+  justify-content: center;
+}
